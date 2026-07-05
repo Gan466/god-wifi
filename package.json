@@ -1,0 +1,39 @@
+{
+  "name": "godmode-wifi",
+  "version": "2.0.0",
+  "description": "😈 GODMODE WiFi - Advanced WiFi Security Assessment Tool",
+  "main": "god.js",
+  "scripts": {
+    "start": "node god.js --help",
+    "scan": "node god.js --scan",
+    "crack": "node god.js --crack",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wifi",
+    "cracking",
+    "wpa2",
+    "wpa3",
+    "wps",
+    "handshake",
+    "pmkid",
+    "deauth",
+    "security",
+    "pentest",
+    "termux",
+    "android"
+  ],
+  "author": "Gan466",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gan466/god-wifi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gan466/god-wifi/issues"
+  },
+  "homepage": "https://github.com/Gan466/god-wifi#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
